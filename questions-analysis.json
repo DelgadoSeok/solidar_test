@@ -1,0 +1,202 @@
+{
+  "1": {
+    "pregunta": "Quien Eres?",
+    "opciones": {
+      "1": {
+        "texto": "Hombre",
+        "id_destino": "2",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "Mujer",
+        "id_destino": "2",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "2": {
+    "pregunta": "Has experimentado violencia fisica en los ultimos 12 meses?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "3",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "9",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "No estoy seguro",
+        "id_destino": "10",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "3": {
+    "pregunta": "Donde ocurrio la situacion violenta?",
+    "opciones": {
+      "1": {
+        "texto": "En el hogar",
+        "id_destino": "4",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "En el trabajo",
+        "id_destino": "4",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "En la escuela",
+        "id_destino": "4",
+        "tipo_destino": "pregunta"
+      },
+      "4": {
+        "texto": "En otro lugar público",
+        "id_destino": "4",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "4": {
+    "pregunta": "Conoces a la persona que fué violenta contigo?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "5",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "5",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "No lo tengo del todo claro",
+        "id_destino": "5",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "5": {
+    "pregunta": "Has reportado el incidente a alguna autoridad?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "6",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "6",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "Es complicado",
+        "id_destino": "6",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "6": {
+    "pregunta": "Necesitaste atencion medica debido al incidente?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "7",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "7",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "Tal vez si",
+        "id_destino": "7",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "7": {
+    "pregunta": "Como te sientes actualmente respecto al incidente?",
+    "opciones": {
+      "1": {
+        "texto": "Asustado/a",
+        "id_destino": "8",
+        "tipo_destino": "pregunta"
+      },
+      "2": {
+        "texto": "Enojado/a",
+        "id_destino": "8",
+        "tipo_destino": "pregunta"
+      },
+      "3": {
+        "texto": "Indiferente",
+        "id_destino": "8",
+        "tipo_destino": "pregunta"
+      }
+    }
+  },
+  "8": {
+    "pregunta": "Hay alguien en quien confies para hablar sobre lo sucedido?",
+    "opciones": {
+      "1": {
+        "texto": "Si, un amigo/a",
+        "id_destino": "1",
+        "tipo_destino": "conclusion"
+      },
+      "2": {
+        "texto": "Si, un familiar",
+        "id_destino": "2",
+        "tipo_destino": "conclusion"
+      },
+      "3": {
+        "texto": "Si, un profesional",
+        "id_destino": "3",
+        "tipo_destino": "conclusion"
+      },
+      "4": {
+        "texto": "No, nadie",
+        "id_destino": "4",
+        "tipo_destino": "conclusion"
+      }
+    }
+  },
+  "9": {
+    "pregunta": "Conoces a alguien que haya sido víctima de violencia?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "5",
+        "tipo_destino": "conclusion"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "2",
+        "tipo_destino": "conclusion"
+      },
+      "3": {
+        "texto": "Es probable",
+        "id_destino": "1",
+        "tipo_destino": "conclusion"
+      }
+    }
+  },
+  "10": {
+    "pregunta": "Tienes pareja?",
+    "opciones": {
+      "1": {
+        "texto": "Si",
+        "id_destino": "3",
+        "tipo_destino": "conclusion"
+      },
+      "2": {
+        "texto": "No",
+        "id_destino": "5",
+        "tipo_destino": "conclusion"
+      }
+    }
+  }
+}

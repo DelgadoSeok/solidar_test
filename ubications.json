@@ -1,0 +1,1627 @@
+{
+  "2": {
+    "nombre": "Santa Cruz",
+    "provincias": {
+      "1": {
+        "nombre": "Andrés Ibáñez",
+        "ubicaciones": [
+          {
+            "latitud": -17.783327,
+            "longitud": -63.182140,
+            "direccion": "Av. Principal #123, Santa Cruz de la Sierra, Bolivia",
+            "telefono": "+591 3 333 4444"
+          },
+          {
+            "latitud": -17.789654,
+            "longitud": -63.189321,
+            "direccion": "Calle Comercio #456, Santa Cruz de la Sierra, Bolivia",
+            "telefono": "+591 3 333 5555"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Ángel Sandóval",
+        "ubicaciones": [
+          {
+            "latitud": -17.543210,
+            "longitud": -63.123456,
+            "direccion": "Av. Libertad #789, San Juan de Yapacaní, Bolivia",
+            "telefono": "+591 3 444 6666"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Chiquitos",
+        "ubicaciones": [
+          {
+            "latitud": -18.345678,
+            "longitud": -59.876543,
+            "direccion": "Calle Principal #101, San José de Chiquitos, Bolivia",
+            "telefono": "+591 3 555 7777"
+          },
+          {
+            "latitud": -18.356789,
+            "longitud": -59.865432,
+            "direccion": "Av. Bolívar #202, San José de Chiquitos, Bolivia",
+            "telefono": "+591 3 555 8888"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Cordillera",
+        "ubicaciones": [
+          {
+            "latitud": -19.123456,
+            "longitud": -63.456789,
+            "direccion": "Av. Independencia #303, Lagunillas, Bolivia",
+            "telefono": "+591 3 666 9999"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Florida",
+        "ubicaciones": [
+          {
+            "latitud": -18.234567,
+            "longitud": -63.567890,
+            "direccion": "Calle Florida #404, Samaipata, Bolivia",
+            "telefono": "+591 3 777 0000"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Germán Busch",
+        "ubicaciones": [
+          {
+            "latitud": -17.456789,
+            "longitud": -63.678901,
+            "direccion": "Av. Busch #505, Puerto Suárez, Bolivia",
+            "telefono": "+591 3 888 1111"
+          },
+          {
+            "latitud": -17.467890,
+            "longitud": -63.689012,
+            "direccion": "Calle Sucre #606, Puerto Suárez, Bolivia",
+            "telefono": "+591 3 888 2222"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Guarayos",
+        "ubicaciones": [
+          {
+            "latitud": -15.678901,
+            "longitud": -63.789012,
+            "direccion": "Av. Guarayos #707, Ascensión de Guarayos, Bolivia",
+            "telefono": "+591 3 999 3333"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Ichilo",
+        "ubicaciones": [
+          {
+            "latitud": -17.789012,
+            "longitud": -63.890123,
+            "direccion": "Calle Ichilo #808, Buena Vista, Bolivia",
+            "telefono": "+591 3 000 4444"
+          },
+          {
+            "latitud": -17.798765,
+            "longitud": -63.901234,
+            "direccion": "Av. Principal #909, Buena Vista, Bolivia",
+            "telefono": "+591 3 000 5555"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Warnes",
+        "ubicaciones": [
+          {
+            "latitud": -17.501234,
+            "longitud": -63.123456,
+            "direccion": "Av. Warnes #111, Warnes, Bolivia",
+            "telefono": "+591 3 111 6666"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "Velasco",
+        "ubicaciones": [
+          {
+            "latitud": -15.612345,
+            "longitud": -60.987654,
+            "direccion": "Calle Velasco #222, San Ignacio de Velasco, Bolivia",
+            "telefono": "+591 3 222 7777"
+          }
+        ]
+      },
+      "11": {
+        "nombre": "Caballero",
+        "ubicaciones": [
+          {
+            "latitud": -18.345678,
+            "longitud": -64.123456,
+            "direccion": "Av. Caballero #333, Comarapa, Bolivia",
+            "telefono": "+591 3 333 8888"
+          }
+        ]
+      },
+      "12": {
+        "nombre": "Ñuflo de Chaves",
+        "ubicaciones": [
+          {
+            "latitud": -16.234567,
+            "longitud": -62.345678,
+            "direccion": "Calle Ñuflo #444, Concepción, Bolivia",
+            "telefono": "+591 3 444 9999"
+          },
+          {
+            "latitud": -16.245678,
+            "longitud": -62.356789,
+            "direccion": "Av. Chaves #555, Concepción, Bolivia",
+            "telefono": "+591 3 444 0000"
+          }
+        ]
+      },
+      "13": {
+        "nombre": "Obispo Santistevan",
+        "ubicaciones": [
+          {
+            "latitud": -17.456789,
+            "longitud": -63.567890,
+            "direccion": "Av. Santistevan #666, Montero, Bolivia",
+            "telefono": "+591 3 555 1111"
+          }
+        ]
+      },
+      "14": {
+        "nombre": "Sara",
+        "ubicaciones": [
+          {
+            "latitud": -17.567890,
+            "longitud": -63.678901,
+            "direccion": "Calle Sara #777, Portachuelo, Bolivia",
+            "telefono": "+591 3 666 2222"
+          }
+        ]
+      },
+      "15": {
+        "nombre": "Vallegrande",
+        "ubicaciones": [
+          {
+            "latitud": -18.678901,
+            "longitud": -64.123456,
+            "direccion": "Av. Vallegrande #888, Vallegrande, Bolivia",
+            "telefono": "+591 3 777 3333"
+          },
+          {
+            "latitud": -18.689012,
+            "longitud": -64.134567,
+            "direccion": "Calle Principal #999, Vallegrande, Bolivia",
+            "telefono": "+591 3 777 4444"
+          }
+        ]
+      }
+    }
+  },
+  "3": {
+    "nombre": "La Paz",
+    "provincias": {
+      "1": {
+        "nombre": "Iturralde",
+        "ubicaciones": [
+          {
+            "latitud": -12.345678,
+            "longitud": -68.123456,
+            "direccion": "Av. Principal #123, Ixiamas, Bolivia",
+            "telefono": "+591 2 111 2222"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Aroma",
+        "ubicaciones": [
+          {
+            "latitud": -17.234567,
+            "longitud": -67.987654,
+            "direccion": "Calle Aroma #456, Sica Sica, Bolivia",
+            "telefono": "+591 2 222 3333"
+          },
+          {
+            "latitud": -17.245678,
+            "longitud": -67.976543,
+            "direccion": "Av. Libertad #789, Sica Sica, Bolivia",
+            "telefono": "+591 2 222 4444"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Bautista Saavedra",
+        "ubicaciones": [
+          {
+            "latitud": -15.123456,
+            "longitud": -68.765432,
+            "direccion": "Av. Saavedra #101, Charazani, Bolivia",
+            "telefono": "+591 2 333 5555"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Caranavi",
+        "ubicaciones": [
+          {
+            "latitud": -15.678901,
+            "longitud": -67.654321,
+            "direccion": "Calle Caranavi #202, Caranavi, Bolivia",
+            "telefono": "+591 2 444 6666"
+          },
+          {
+            "latitud": -15.689012,
+            "longitud": -67.643210,
+            "direccion": "Av. Principal #303, Caranavi, Bolivia",
+            "telefono": "+591 2 444 7777"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Camacho",
+        "ubicaciones": [
+          {
+            "latitud": -16.234567,
+            "longitud": -69.123456,
+            "direccion": "Av. Camacho #404, Puerto Acosta, Bolivia",
+            "telefono": "+591 2 555 8888"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Franz Tamayo",
+        "ubicaciones": [
+          {
+            "latitud": -14.345678,
+            "longitud": -68.234567,
+            "direccion": "Calle Tamayo #505, Apolo, Bolivia",
+            "telefono": "+591 2 666 9999"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Gualberto Villarroel",
+        "ubicaciones": [
+          {
+            "latitud": -17.456789,
+            "longitud": -67.345678,
+            "direccion": "Av. Villarroel #606, San Pedro de Curahuara, Bolivia",
+            "telefono": "+591 2 777 0000"
+          },
+          {
+            "latitud": -17.467890,
+            "longitud": -67.356789,
+            "direccion": "Calle Principal #707, San Pedro de Curahuara, Bolivia",
+            "telefono": "+591 2 777 1111"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Ingavi",
+        "ubicaciones": [
+          {
+            "latitud": -16.567890,
+            "longitud": -68.456789,
+            "direccion": "Av. Ingavi #808, Viacha, Bolivia",
+            "telefono": "+591 2 888 2222"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Inquisivi",
+        "ubicaciones": [
+          {
+            "latitud": -16.678901,
+            "longitud": -67.567890,
+            "direccion": "Calle Inquisivi #909, Inquisivi, Bolivia",
+            "telefono": "+591 2 999 3333"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "General José Manuel Pando",
+        "ubicaciones": [
+          {
+            "latitud": -11.789012,
+            "longitud": -68.678901,
+            "direccion": "Av. Pando #111, Santiago de Machaca, Bolivia",
+            "telefono": "+591 2 000 4444"
+          },
+          {
+            "latitud": -11.798765,
+            "longitud": -68.689012,
+            "direccion": "Calle Principal #222, Santiago de Machaca, Bolivia",
+            "telefono": "+591 2 000 5555"
+          }
+        ]
+      },
+      "11": {
+        "nombre": "Loayza",
+        "ubicaciones": [
+          {
+            "latitud": -17.123456,
+            "longitud": -67.789012,
+            "direccion": "Av. Loayza #333, Luribay, Bolivia",
+            "telefono": "+591 2 111 6666"
+          }
+        ]
+      },
+      "12": {
+        "nombre": "Larecaja",
+        "ubicaciones": [
+          {
+            "latitud": -15.234567,
+            "longitud": -68.890123,
+            "direccion": "Calle Larecaja #444, Sorata, Bolivia",
+            "telefono": "+591 2 222 7777"
+          }
+        ]
+      },
+      "13": {
+        "nombre": "Los Andes",
+        "ubicaciones": [
+          {
+            "latitud": -16.345678,
+            "longitud": -68.901234,
+            "direccion": "Av. Los Andes #555, Pucarani, Bolivia",
+            "telefono": "+591 2 333 8888"
+          },
+          {
+            "latitud": -16.356789,
+            "longitud": -68.912345,
+            "direccion": "Calle Principal #666, Pucarani, Bolivia",
+            "telefono": "+591 2 333 9999"
+          }
+        ]
+      },
+      "14": {
+        "nombre": "Manco Kapac",
+        "ubicaciones": [
+          {
+            "latitud": -16.567890,
+            "longitud": -69.012345,
+            "direccion": "Av. Kapac #777, Copacabana, Bolivia",
+            "telefono": "+591 2 444 0000"
+          }
+        ]
+      },
+      "15": {
+        "nombre": "Muñecas",
+        "ubicaciones": [
+          {
+            "latitud": -15.678901,
+            "longitud": -68.123456,
+            "direccion": "Calle Muñecas #888, Chuma, Bolivia",
+            "telefono": "+591 2 555 1111"
+          }
+        ]
+      },
+      "16": {
+        "nombre": "Nor Yungas",
+        "ubicaciones": [
+          {
+            "latitud": -16.123456,
+            "longitud": -67.234567,
+            "direccion": "Av. Yungas #999, Coroico, Bolivia",
+            "telefono": "+591 2 666 2222"
+          },
+          {
+            "latitud": -16.134567,
+            "longitud": -67.245678,
+            "direccion": "Calle Principal #1010, Coroico, Bolivia",
+            "telefono": "+591 2 666 3333"
+          }
+        ]
+      },
+      "17": {
+        "nombre": "Omasuyos",
+        "ubicaciones": [
+          {
+            "latitud": -15.789012,
+            "longitud": -68.345678,
+            "direccion": "Av. Omasuyos #1111, Achacachi, Bolivia",
+            "telefono": "+591 2 777 4444"
+          }
+        ]
+      },
+      "18": {
+        "nombre": "Pacajes",
+        "ubicaciones": [
+          {
+            "latitud": -17.890123,
+            "longitud": -68.456789,
+            "direccion": "Calle Pacajes #1212, Corocoro, Bolivia",
+            "telefono": "+591 2 888 5555"
+          }
+        ]
+      },
+      "19": {
+        "nombre": "Murillo",
+        "ubicaciones": [
+          {
+            "latitud": -16.498765,
+            "longitud": -68.123456,
+            "direccion": "Av. Murillo #1313, La Paz, Bolivia",
+            "telefono": "+591 2 999 6666"
+          },
+          {
+            "latitud": -16.509876,
+            "longitud": -68.134567,
+            "direccion": "Calle Principal #1414, La Paz, Bolivia",
+            "telefono": "+591 2 999 7777"
+          }
+        ]
+      },
+      "20": {
+        "nombre": "Sud Yungas",
+        "ubicaciones": [
+          {
+            "latitud": -16.789012,
+            "longitud": -67.456789,
+            "direccion": "Av. Yungas #1515, Chulumani, Bolivia",
+            "telefono": "+591 2 000 8888"
+          }
+        ]
+      }
+    }
+  },
+  "4": {
+    "nombre": "Cochabamba",
+    "provincias": {
+      "1": {
+        "nombre": "Arani",
+        "ubicaciones": [
+          {
+            "latitud": -17.567890,
+            "longitud": -65.765432,
+            "direccion": "Av. Principal #123, Arani, Bolivia",
+            "telefono": "+591 4 111 2222"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Arque",
+        "ubicaciones": [
+          {
+            "latitud": -17.678901,
+            "longitud": -66.876543,
+            "direccion": "Calle Arque #456, Arque, Bolivia",
+            "telefono": "+591 4 222 3333"
+          },
+          {
+            "latitud": -17.689012,
+            "longitud": -66.865432,
+            "direccion": "Av. Libertad #789, Arque, Bolivia",
+            "telefono": "+591 4 222 4444"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Ayopaya",
+        "ubicaciones": [
+          {
+            "latitud": -16.789012,
+            "longitud": -66.987654,
+            "direccion": "Av. Ayopaya #101, Independencia, Bolivia",
+            "telefono": "+591 4 333 5555"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Bolívar",
+        "ubicaciones": [
+          {
+            "latitud": -18.123456,
+            "longitud": -66.123456,
+            "direccion": "Calle Bolívar #202, Bolívar, Bolivia",
+            "telefono": "+591 4 444 6666"
+          },
+          {
+            "latitud": -18.134567,
+            "longitud": -66.134567,
+            "direccion": "Av. Principal #303, Bolívar, Bolivia",
+            "telefono": "+591 4 444 7777"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Capinota",
+        "ubicaciones": [
+          {
+            "latitud": -17.712345,
+            "longitud": -66.234567,
+            "direccion": "Av. Capinota #404, Capinota, Bolivia",
+            "telefono": "+591 4 555 8888"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Carrasco",
+        "ubicaciones": [
+          {
+            "latitud": -17.823456,
+            "longitud": -64.345678,
+            "direccion": "Calle Carrasco #505, Totora, Bolivia",
+            "telefono": "+591 4 666 9999"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Cercado",
+        "ubicaciones": [
+          {
+            "latitud": -17.389012,
+            "longitud": -66.156789,
+            "direccion": "Av. Pando #606, Cochabamba, Bolivia",
+            "telefono": "+591 4 777 0000"
+          },
+          {
+            "latitud": -17.398765,
+            "longitud": -66.145678,
+            "direccion": "Calle España #707, Cochabamba, Bolivia",
+            "telefono": "+591 4 777 1111"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Chapare",
+        "ubicaciones": [
+          {
+            "latitud": -16.987654,
+            "longitud": -65.678901,
+            "direccion": "Av. Chapare #808, Villa Tunari, Bolivia",
+            "telefono": "+591 4 888 2222"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Esteban Arze",
+        "ubicaciones": [
+          {
+            "latitud": -17.654321,
+            "longitud": -66.234567,
+            "direccion": "Calle Arze #909, Tarata, Bolivia",
+            "telefono": "+591 4 999 3333"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "Germán Jordán",
+        "ubicaciones": [
+          {
+            "latitud": -17.765432,
+            "longitud": -65.789012,
+            "direccion": "Av. Jordán #111, Cliza, Bolivia",
+            "telefono": "+591 4 000 4444"
+          },
+          {
+            "latitud": -17.776543,
+            "longitud": -65.798765,
+            "direccion": "Calle Principal #222, Cliza, Bolivia",
+            "telefono": "+591 4 000 5555"
+          }
+        ]
+      },
+      "11": {
+        "nombre": "Mizque",
+        "ubicaciones": [
+          {
+            "latitud": -17.876543,
+            "longitud": -65.345678,
+            "direccion": "Av. Mizque #333, Mizque, Bolivia",
+            "telefono": "+591 4 111 6666"
+          }
+        ]
+      },
+      "12": {
+        "nombre": "Campero",
+        "ubicaciones": [
+          {
+            "latitud": -18.234567,
+            "longitud": -64.456789,
+            "direccion": "Calle Campero #444, Aiquile, Bolivia",
+            "telefono": "+591 4 222 7777"
+          }
+        ]
+      },
+      "13": {
+        "nombre": "Punata",
+        "ubicaciones": [
+          {
+            "latitud": -17.543210,
+            "longitud": -65.876543,
+            "direccion": "Av. Punata #555, Punata, Bolivia",
+            "telefono": "+591 4 333 8888"
+          },
+          {
+            "latitud": -17.554321,
+            "longitud": -65.887654,
+            "direccion": "Calle Principal #666, Punata, Bolivia",
+            "telefono": "+591 4 333 9999"
+          }
+        ]
+      },
+      "14": {
+        "nombre": "Quillacollo",
+        "ubicaciones": [
+          {
+            "latitud": -17.398765,
+            "longitud": -66.278901,
+            "direccion": "Av. Quillacollo #777, Quillacollo, Bolivia",
+            "telefono": "+591 4 444 0000"
+          }
+        ]
+      },
+      "15": {
+        "nombre": "Tapacarí",
+        "ubicaciones": [
+          {
+            "latitud": -17.512345,
+            "longitud": -66.654321,
+            "direccion": "Calle Tapacarí #888, Tapacarí, Bolivia",
+            "telefono": "+591 4 555 1111"
+          }
+        ]
+      },
+      "16": {
+        "nombre": "Tiraque",
+        "ubicaciones": [
+          {
+            "latitud": -17.432109,
+            "longitud": -65.765432,
+            "direccion": "Av. Tiraque #999, Tiraque, Bolivia",
+            "telefono": "+591 4 666 2222"
+          },
+          {
+            "latitud": -17.443210,
+            "longitud": -65.776543,
+            "direccion": "Calle Principal #1010, Tiraque, Bolivia",
+            "telefono": "+591 4 666 3333"
+          }
+        ]
+      }
+    }
+  },
+  "5": {
+    "nombre": "Oruro",
+    "provincias": {
+      "1": {
+        "nombre": "Sabaya",
+        "ubicaciones": [
+          {
+            "latitud": -19.012345,
+            "longitud": -68.123456,
+            "direccion": "Av. Principal #123, Sabaya, Bolivia",
+            "telefono": "+591 5 111 2222"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Carangas",
+        "ubicaciones": [
+          {
+            "latitud": -18.123456,
+            "longitud": -68.234567,
+            "direccion": "Calle Carangas #456, Corque, Bolivia",
+            "telefono": "+591 5 222 3333"
+          },
+          {
+            "latitud": -18.134567,
+            "longitud": -68.245678,
+            "direccion": "Av. Libertad #789, Corque, Bolivia",
+            "telefono": "+591 5 222 4444"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Cercado",
+        "ubicaciones": [
+          {
+            "latitud": -17.965432,
+            "longitud": -67.123456,
+            "direccion": "Av. Cercado #101, Oruro, Bolivia",
+            "telefono": "+591 5 333 5555"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Abaroa",
+        "ubicaciones": [
+          {
+            "latitud": -18.456789,
+            "longitud": -67.234567,
+            "direccion": "Calle Abaroa #202, Challapata, Bolivia",
+            "telefono": "+591 5 444 6666"
+          },
+          {
+            "latitud": -18.467890,
+            "longitud": -67.245678,
+            "direccion": "Av. Principal #303, Challapata, Bolivia",
+            "telefono": "+591 5 444 7777"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Ladislao Cabrera",
+        "ubicaciones": [
+          {
+            "latitud": -19.567890,
+            "longitud": -67.345678,
+            "direccion": "Av. Cabrera #404, Salinas de Garci Mendoza, Bolivia",
+            "telefono": "+591 5 555 8888"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Litoral",
+        "ubicaciones": [
+          {
+            "latitud": -18.678901,
+            "longitud": -68.456789,
+            "direccion": "Calle Litoral #505, Huachacalla, Bolivia",
+            "telefono": "+591 5 666 9999"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Nor Carangas",
+        "ubicaciones": [
+          {
+            "latitud": -17.789012,
+            "longitud": -68.567890,
+            "direccion": "Av. Nor Carangas #606, Huayllamarca, Bolivia",
+            "telefono": "+591 5 777 0000"
+          },
+          {
+            "latitud": -17.798765,
+            "longitud": -68.578901,
+            "direccion": "Calle Principal #707, Huayllamarca, Bolivia",
+            "telefono": "+591 5 777 1111"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Dalence",
+        "ubicaciones": [
+          {
+            "latitud": -18.234567,
+            "longitud": -66.789012,
+            "direccion": "Av. Dalence #808, Huanuni, Bolivia",
+            "telefono": "+591 5 888 2222"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Poopó",
+        "ubicaciones": [
+          {
+            "latitud": -18.345678,
+            "longitud": -66.890123,
+            "direccion": "Calle Poopó #909, Poopó, Bolivia",
+            "telefono": "+591 5 999 3333"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "Mejillones",
+        "ubicaciones": [
+          {
+            "latitud": -18.456789,
+            "longitud": -67.901234,
+            "direccion": "Av. Mejillones #111, La Rivera, Bolivia",
+            "telefono": "+591 5 000 4444"
+          },
+          {
+            "latitud": -18.467890,
+            "longitud": -67.912345,
+            "direccion": "Calle Principal #222, La Rivera, Bolivia",
+            "telefono": "+591 5 000 5555"
+          }
+        ]
+      },
+      "11": {
+        "nombre": "Sajama",
+        "ubicaciones": [
+          {
+            "latitud": -18.567890,
+            "longitud": -68.012345,
+            "direccion": "Av. Sajama #333, Curahuara de Carangas, Bolivia",
+            "telefono": "+591 5 111 6666"
+          }
+        ]
+      },
+      "12": {
+        "nombre": "San Pedro de Totora",
+        "ubicaciones": [
+          {
+            "latitud": -17.678901,
+            "longitud": -68.123456,
+            "direccion": "Calle Totora #444, San Pedro de Totora, Bolivia",
+            "telefono": "+591 5 222 7777"
+          }
+        ]
+      },
+      "13": {
+        "nombre": "Saucarí",
+        "ubicaciones": [
+          {
+            "latitud": -17.789012,
+            "longitud": -67.234567,
+            "direccion": "Av. Saucarí #555, Toledo, Bolivia",
+            "telefono": "+591 5 333 8888"
+          },
+          {
+            "latitud": -17.798765,
+            "longitud": -67.245678,
+            "direccion": "Calle Principal #666, Toledo, Bolivia",
+            "telefono": "+591 5 333 9999"
+          }
+        ]
+      },
+      "14": {
+        "nombre": "Sebastián Pagador",
+        "ubicaciones": [
+          {
+            "latitud": -18.890123,
+            "longitud": -66.345678,
+            "direccion": "Av. Pagador #777, Santiago de Huari, Bolivia",
+            "telefono": "+591 5 444 0000"
+          }
+        ]
+      },
+      "15": {
+        "nombre": "Sud Carangas",
+        "ubicaciones": [
+          {
+            "latitud": -18.901234,
+            "longitud": -68.456789,
+            "direccion": "Calle Sud Carangas #888, Pampa Aullagas, Bolivia",
+            "telefono": "+591 5 555 1111"
+          }
+        ]
+      },
+      "16": {
+        "nombre": "Tomás Barrón",
+        "ubicaciones": [
+          {
+            "latitud": -17.012345,
+            "longitud": -67.567890,
+            "direccion": "Av. Barrón #999, Eucaliptus, Bolivia",
+            "telefono": "+591 5 666 2222"
+          },
+          {
+            "latitud": -17.023456,
+            "longitud": -67.578901,
+            "direccion": "Calle Principal #1010, Eucaliptus, Bolivia",
+            "telefono": "+591 5 666 3333"
+          }
+        ]
+      }
+    }
+  },
+  "6": {
+    "nombre": "Potosí",
+    "provincias": {
+      "1": {
+        "nombre": "Alonso de Ibáñez",
+        "ubicaciones": [
+          {
+            "latitud": -19.500000,
+            "longitud": -65.750000,
+            "direccion": "Av. Principal 100, Alonso de Ibáñez, Potosí, Bolivia",
+            "telefono": "+591 2 1111111"
+          },
+          {
+            "latitud": -19.501000,
+            "longitud": -65.751000,
+            "direccion": "Calle Secundaria 200, Alonso de Ibáñez, Potosí, Bolivia",
+            "telefono": "+591 2 2222222"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Quijarro",
+        "ubicaciones": [
+          {
+            "latitud": -19.600000,
+            "longitud": -65.800000,
+            "direccion": "Av. Quijarro 50, Quijarro, Potosí, Bolivia",
+            "telefono": "+591 2 3333333"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "General Bilbao",
+        "ubicaciones": [
+          {
+            "latitud": -19.700000,
+            "longitud": -65.900000,
+            "direccion": "Plaza Central 1, General Bilbao, Potosí, Bolivia",
+            "telefono": "+591 2 4444444"
+          },
+          {
+            "latitud": -19.701000,
+            "longitud": -65.901000,
+            "direccion": "Calle de la Libertad 2, General Bilbao, Potosí, Bolivia",
+            "telefono": "+591 2 5555555"
+          },
+          {
+            "latitud": -19.702000,
+            "longitud": -65.902000,
+            "direccion": "Av. Independencia 3, General Bilbao, Potosí, Bolivia",
+            "telefono": "+591 2 6666666"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Charcas",
+        "ubicaciones": [
+          {
+            "latitud": -19.550000,
+            "longitud": -65.770000,
+            "direccion": "Av. Charcas 10, Charcas, Potosí, Bolivia",
+            "telefono": "+591 2 7777777"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Chayanta",
+        "ubicaciones": [
+          {
+            "latitud": -19.560000,
+            "longitud": -65.780000,
+            "direccion": "Calle Chayanta 20, Chayanta, Potosí, Bolivia",
+            "telefono": "+591 2 8888888"
+          },
+          {
+            "latitud": -19.561000,
+            "longitud": -65.781000,
+            "direccion": "Av. Chayanta 30, Chayanta, Potosí, Bolivia",
+            "telefono": "+591 2 9999999"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Cornelio Saavedra",
+        "ubicaciones": [
+          {
+            "latitud": -19.570000,
+            "longitud": -65.790000,
+            "direccion": "Plaza Cornelio 40, Cornelio Saavedra, Potosí, Bolivia",
+            "telefono": "+591 2 1010101"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Daniel Campos",
+        "ubicaciones": [
+          {
+            "latitud": -19.580000,
+            "longitud": -65.800000,
+            "direccion": "Calle Daniel 50, Daniel Campos, Potosí, Bolivia",
+            "telefono": "+591 2 1212121"
+          },
+          {
+            "latitud": -19.581000,
+            "longitud": -65.801000,
+            "direccion": "Av. Campos 60, Daniel Campos, Potosí, Bolivia",
+            "telefono": "+591 2 1313131"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Enrique Baldivieso",
+        "ubicaciones": [
+          {
+            "latitud": -19.590000,
+            "longitud": -65.810000,
+            "direccion": "Plaza Enrique 70, Enrique Baldivieso, Potosí, Bolivia",
+            "telefono": "+591 2 1414141"
+          },
+          {
+            "latitud": -19.591000,
+            "longitud": -65.811000,
+            "direccion": "Calle Baldivieso 80, Enrique Baldivieso, Potosí, Bolivia",
+            "telefono": "+591 2 1515151"
+          },
+          {
+            "latitud": -19.592000,
+            "longitud": -65.812000,
+            "direccion": "Av. Enrique 90, Enrique Baldivieso, Potosí, Bolivia",
+            "telefono": "+591 2 1616161"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Linares",
+        "ubicaciones": [
+          {
+            "latitud": -19.600000,
+            "longitud": -65.820000,
+            "direccion": "Calle Linares 100, Linares, Potosí, Bolivia",
+            "telefono": "+591 2 1717171"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "Modesto Omiste",
+        "ubicaciones": [
+          {
+            "latitud": -19.610000,
+            "longitud": -65.830000,
+            "direccion": "Av. Modesto 110, Modesto Omiste, Potosí, Bolivia",
+            "telefono": "+591 2 1818181"
+          },
+          {
+            "latitud": -19.611000,
+            "longitud": -65.831000,
+            "direccion": "Plaza Omiste 120, Modesto Omiste, Potosí, Bolivia",
+            "telefono": "+591 2 1919191"
+          }
+        ]
+      },
+      "11": {
+        "nombre": "Nor Chichas",
+        "ubicaciones": [
+          {
+            "latitud": -19.620000,
+            "longitud": -65.840000,
+            "direccion": "Calle Nor Chichas 130, Nor Chichas, Potosí, Bolivia",
+            "telefono": "+591 2 2020202"
+          }
+        ]
+      },
+      "12": {
+        "nombre": "Nor Lípez",
+        "ubicaciones": [
+          {
+            "latitud": -19.630000,
+            "longitud": -65.850000,
+            "direccion": "Av. Nor Lípez 140, Nor Lípez, Potosí, Bolivia",
+            "telefono": "+591 2 2121212"
+          },
+          {
+            "latitud": -19.631000,
+            "longitud": -65.851000,
+            "direccion": "Plaza Nor Lípez 150, Nor Lípez, Potosí, Bolivia",
+            "telefono": "+591 2 2222223"
+          },
+          {
+            "latitud": -19.632000,
+            "longitud": -65.852000,
+            "direccion": "Calle Nor Lípez 160, Nor Lípez, Potosí, Bolivia",
+            "telefono": "+591 2 2323232"
+          }
+        ]
+      },
+      "13": {
+        "nombre": "Rafael Bustillo",
+        "ubicaciones": [
+          {
+            "latitud": -19.640000,
+            "longitud": -65.860000,
+            "direccion": "Av. Rafael 170, Rafael Bustillo, Potosí, Bolivia",
+            "telefono": "+591 2 2424242"
+          },
+          {
+            "latitud": -19.641000,
+            "longitud": -65.861000,
+            "direccion": "Plaza Bustillo 180, Rafael Bustillo, Potosí, Bolivia",
+            "telefono": "+591 2 2525252"
+          }
+        ]
+      },
+      "14": {
+        "nombre": "Sud Chichas",
+        "ubicaciones": [
+          {
+            "latitud": -19.650000,
+            "longitud": -65.870000,
+            "direccion": "Calle Sud Chichas 190, Sud Chichas, Potosí, Bolivia",
+            "telefono": "+591 2 2626262"
+          }
+        ]
+      },
+      "15": {
+        "nombre": "Sud Lípez",
+        "ubicaciones": [
+          {
+            "latitud": -19.660000,
+            "longitud": -65.880000,
+            "direccion": "Av. Sud Lípez 200, Sud Lípez, Potosí, Bolivia",
+            "telefono": "+591 2 2727272"
+          },
+          {
+            "latitud": -19.661000,
+            "longitud": -65.881000,
+            "direccion": "Calle Sud Lípez 210, Sud Lípez, Potosí, Bolivia",
+            "telefono": "+591 2 2828282"
+          }
+        ]
+      },
+      "16": {
+        "nombre": "Tomás Frías",
+        "ubicaciones": [
+          {
+            "latitud": -19.670000,
+            "longitud": -65.890000,
+            "direccion": "Plaza Tomás 220, Tomás Frías, Potosí, Bolivia",
+            "telefono": "+591 2 2929292"
+          }
+        ]
+      }
+    }
+  },
+  "7": {
+    "nombre": "Tarija",
+    "provincias": {
+      "1": {
+        "nombre": "Arce",
+        "ubicaciones": [
+          {
+            "latitud": -21.550000,
+            "longitud": -64.750000,
+            "direccion": "Av. Arce 100, Tarija, Bolivia",
+            "telefono": "+591 3 1000000"
+          },
+          {
+            "latitud": -21.551000,
+            "longitud": -64.751000,
+            "direccion": "Calle Arce 200, Tarija, Bolivia",
+            "telefono": "+591 3 1000001"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "O'Connor",
+        "ubicaciones": [
+          {
+            "latitud": -21.560000,
+            "longitud": -64.760000,
+            "direccion": "Av. O'Connor 150, Tarija, Bolivia",
+            "telefono": "+591 3 1100000"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Cercado",
+        "ubicaciones": [
+          {
+            "latitud": -21.570000,
+            "longitud": -64.770000,
+            "direccion": "Calle Cercado 50, Tarija, Bolivia",
+            "telefono": "+591 3 1200000"
+          },
+          {
+            "latitud": -21.571000,
+            "longitud": -64.771000,
+            "direccion": "Av. Cercado 60, Tarija, Bolivia",
+            "telefono": "+591 3 1200001"
+          },
+          {
+            "latitud": -21.572000,
+            "longitud": -64.772000,
+            "direccion": "Plaza Cercado 70, Tarija, Bolivia",
+            "telefono": "+591 3 1200002"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Méndez",
+        "ubicaciones": [
+          {
+            "latitud": -21.580000,
+            "longitud": -64.780000,
+            "direccion": "Av. Méndez 80, Tarija, Bolivia",
+            "telefono": "+591 3 1300000"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Gran Chaco",
+        "ubicaciones": [
+          {
+            "latitud": -21.590000,
+            "longitud": -64.790000,
+            "direccion": "Calle Gran Chaco 90, Tarija, Bolivia",
+            "telefono": "+591 3 1400000"
+          },
+          {
+            "latitud": -21.591000,
+            "longitud": -64.791000,
+            "direccion": "Av. Gran Chaco 100, Tarija, Bolivia",
+            "telefono": "+591 3 1400001"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "José María Avilés",
+        "ubicaciones": [
+          {
+            "latitud": -21.600000,
+            "longitud": -64.800000,
+            "direccion": "Plaza Avilés 110, Tarija, Bolivia",
+            "telefono": "+591 3 1500000"
+          }
+        ]
+      }
+    }
+  },
+  "8": {
+    "nombre": "Chuquisaca",
+    "provincias": {
+      "1": {
+        "nombre": "Belisario Boeto",
+        "ubicaciones": [
+          {
+            "latitud": -19.000100,
+            "longitud": -65.250100,
+            "direccion": "Av. Boeto 101, Belisario Boeto, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1001001"
+          },
+          {
+            "latitud": -19.000200,
+            "longitud": -65.250200,
+            "direccion": "Calle Boeto 102, Belisario Boeto, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1001002"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Hernando Siles",
+        "ubicaciones": [
+          {
+            "latitud": -19.010000,
+            "longitud": -65.260000,
+            "direccion": "Av. Siles 200, Hernando Siles, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1102000"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Zudáñez",
+        "ubicaciones": [
+          {
+            "latitud": -19.020000,
+            "longitud": -65.270000,
+            "direccion": "Plaza Zudáñez 300, Zudáñez, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1203000"
+          },
+          {
+            "latitud": -19.020500,
+            "longitud": -65.270500,
+            "direccion": "Calle Zudáñez 310, Zudáñez, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1203001"
+          },
+          {
+            "latitud": -19.021000,
+            "longitud": -65.271000,
+            "direccion": "Av. Zudáñez 320, Zudáñez, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1203002"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Azurduy",
+        "ubicaciones": [
+          {
+            "latitud": -19.030000,
+            "longitud": -65.280000,
+            "direccion": "Av. Azurduy 400, Azurduy, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1304000"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Luis Calvo",
+        "ubicaciones": [
+          {
+            "latitud": -19.040000,
+            "longitud": -65.290000,
+            "direccion": "Calle Calvo 500, Luis Calvo, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1405000"
+          },
+          {
+            "latitud": -19.040500,
+            "longitud": -65.290500,
+            "direccion": "Av. Calvo 510, Luis Calvo, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1405001"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Nor Cinti",
+        "ubicaciones": [
+          {
+            "latitud": -19.050000,
+            "longitud": -65.300000,
+            "direccion": "Plaza Nor Cinti 600, Nor Cinti, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1506000"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Oropeza",
+        "ubicaciones": [
+          {
+            "latitud": -19.060000,
+            "longitud": -65.310000,
+            "direccion": "Av. Oropeza 700, Oropeza, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1607000"
+          },
+          {
+            "latitud": -19.060500,
+            "longitud": -65.310500,
+            "direccion": "Calle Oropeza 710, Oropeza, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1607001"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Sud Cinti",
+        "ubicaciones": [
+          {
+            "latitud": -19.070000,
+            "longitud": -65.320000,
+            "direccion": "Av. Sud Cinti 800, Sud Cinti, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1708000"
+          },
+          {
+            "latitud": -19.070500,
+            "longitud": -65.320500,
+            "direccion": "Calle Sud Cinti 810, Sud Cinti, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1708001"
+          },
+          {
+            "latitud": -19.071000,
+            "longitud": -65.321000,
+            "direccion": "Plaza Sud Cinti 820, Sud Cinti, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1708002"
+          }
+        ]
+      },
+      "9": {
+        "nombre": "Tomina",
+        "ubicaciones": [
+          {
+            "latitud": -19.080000,
+            "longitud": -65.330000,
+            "direccion": "Av. Tomina 900, Tomina, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1809000"
+          }
+        ]
+      },
+      "10": {
+        "nombre": "Yamparáez",
+        "ubicaciones": [
+          {
+            "latitud": -19.090000,
+            "longitud": -65.340000,
+            "direccion": "Plaza Yamparáez 1000, Yamparáez, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1910000"
+          },
+          {
+            "latitud": -19.090500,
+            "longitud": -65.340500,
+            "direccion": "Calle Yamparáez 1010, Yamparáez, Chuquisaca, Bolivia",
+            "telefono": "+591 4 1910001"
+          }
+        ]
+      }
+    }
+  },
+  "9": {
+    "nombre": "Beni",
+    "provincias": {
+      "1": {
+        "nombre": "Cercado",
+        "ubicaciones": [
+          {
+            "latitud": -14.800000,
+            "longitud": -65.500000,
+            "direccion": "Av. Principal 123, Cercado, Beni, Bolivia",
+            "telefono": "+591 4 3001000"
+          },
+          {
+            "latitud": -14.801000,
+            "longitud": -65.501000,
+            "direccion": "Calle Secundaria 456, Cercado, Beni, Bolivia",
+            "telefono": "+591 4 3001001"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "Iténez",
+        "ubicaciones": [
+          {
+            "latitud": -14.810000,
+            "longitud": -65.510000,
+            "direccion": "Av. Iténez 789, Iténez, Beni, Bolivia",
+            "telefono": "+591 4 3102000"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "General José Ballivián",
+        "ubicaciones": [
+          {
+            "latitud": -14.820000,
+            "longitud": -65.520000,
+            "direccion": "Plaza Ballivián 101, General José Ballivián, Beni, Bolivia",
+            "telefono": "+591 4 3203000"
+          },
+          {
+            "latitud": -14.821000,
+            "longitud": -65.521000,
+            "direccion": "Calle Ballivián 202, General José Ballivián, Beni, Bolivia",
+            "telefono": "+591 4 3203001"
+          },
+          {
+            "latitud": -14.822000,
+            "longitud": -65.522000,
+            "direccion": "Av. Libertad 303, General José Ballivián, Beni, Bolivia",
+            "telefono": "+591 4 3203002"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Mamoré",
+        "ubicaciones": [
+          {
+            "latitud": -14.830000,
+            "longitud": -65.530000,
+            "direccion": "Av. Mamoré 404, Mamoré, Beni, Bolivia",
+            "telefono": "+591 4 3304000"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Marbán",
+        "ubicaciones": [
+          {
+            "latitud": -14.840000,
+            "longitud": -65.540000,
+            "direccion": "Calle Marbán 505, Marbán, Beni, Bolivia",
+            "telefono": "+591 4 3405000"
+          },
+          {
+            "latitud": -14.841000,
+            "longitud": -65.541000,
+            "direccion": "Av. Marbán 506, Marbán, Beni, Bolivia",
+            "telefono": "+591 4 3405001"
+          }
+        ]
+      },
+      "6": {
+        "nombre": "Moxos",
+        "ubicaciones": [
+          {
+            "latitud": -14.850000,
+            "longitud": -65.550000,
+            "direccion": "Plaza Moxos 607, Moxos, Beni, Bolivia",
+            "telefono": "+591 4 3506000"
+          }
+        ]
+      },
+      "7": {
+        "nombre": "Vaca Díez",
+        "ubicaciones": [
+          {
+            "latitud": -14.860000,
+            "longitud": -65.560000,
+            "direccion": "Av. Vaca Díez 708, Vaca Díez, Beni, Bolivia",
+            "telefono": "+591 4 3607000"
+          },
+          {
+            "latitud": -14.861000,
+            "longitud": -65.561000,
+            "direccion": "Calle Vaca Díez 709, Vaca Díez, Beni, Bolivia",
+            "telefono": "+591 4 3607001"
+          }
+        ]
+      },
+      "8": {
+        "nombre": "Yacuma",
+        "ubicaciones": [
+          {
+            "latitud": -14.870000,
+            "longitud": -65.570000,
+            "direccion": "Av. Yacuma 810, Yacuma, Beni, Bolivia",
+            "telefono": "+591 4 3708000"
+          }
+        ]
+      }
+    }
+  },
+  "10": {
+    "nombre": "Pando",
+    "provincias": {
+      "1": {
+        "nombre": "Abuná",
+        "ubicaciones": [
+          {
+            "latitud": -11.000100,
+            "longitud": -67.000100,
+            "direccion": "Av. Abuná 100, Abuná, Pando, Bolivia",
+            "telefono": "+591 5 1001000"
+          },
+          {
+            "latitud": -11.000200,
+            "longitud": -67.000200,
+            "direccion": "Calle Abuná 101, Abuná, Pando, Bolivia",
+            "telefono": "+591 5 1001001"
+          }
+        ]
+      },
+      "2": {
+        "nombre": "General Federico Román",
+        "ubicaciones": [
+          {
+            "latitud": -11.010000,
+            "longitud": -67.010000,
+            "direccion": "Av. Román 200, General Federico Román, Pando, Bolivia",
+            "telefono": "+591 5 1102000"
+          }
+        ]
+      },
+      "3": {
+        "nombre": "Madre de Dios",
+        "ubicaciones": [
+          {
+            "latitud": -11.020000,
+            "longitud": -67.020000,
+            "direccion": "Plaza Madre de Dios 300, Madre de Dios, Pando, Bolivia",
+            "telefono": "+591 5 1203000"
+          },
+          {
+            "latitud": -11.020500,
+            "longitud": -67.020500,
+            "direccion": "Calle Madre de Dios 301, Madre de Dios, Pando, Bolivia",
+            "telefono": "+591 5 1203001"
+          },
+          {
+            "latitud": -11.021000,
+            "longitud": -67.021000,
+            "direccion": "Av. Madre de Dios 302, Madre de Dios, Pando, Bolivia",
+            "telefono": "+591 5 1203002"
+          }
+        ]
+      },
+      "4": {
+        "nombre": "Manuripi",
+        "ubicaciones": [
+          {
+            "latitud": -11.030000,
+            "longitud": -67.030000,
+            "direccion": "Av. Manuripi 400, Manuripi, Pando, Bolivia",
+            "telefono": "+591 5 1304000"
+          }
+        ]
+      },
+      "5": {
+        "nombre": "Nicolás Suárez",
+        "ubicaciones": [
+          {
+            "latitud": -11.040000,
+            "longitud": -67.040000,
+            "direccion": "Plaza Suárez 500, Nicolás Suárez, Pando, Bolivia",
+            "telefono": "+591 5 1405000"
+          },
+          {
+            "latitud": -11.040500,
+            "longitud": -67.040500,
+            "direccion": "Calle Suárez 501, Nicolás Suárez, Pando, Bolivia",
+            "telefono": "+591 5 1405001"
+          }
+        ]
+      }
+    }
+  }
+}

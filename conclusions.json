@@ -1,0 +1,17 @@
+{
+  "1": {
+    "texto": "Este texto se está mostrando por que el nodo hoja del arbol de preguntas envía a la conclusion 1"
+  },
+  "2": {
+    "texto": "Esto es la conclusion 2, El contenido de este texto cambiará dependiendo de las preguntas que el usuario elija. *Inserte conlusión ingeniosa aquí"
+  },
+  "3": {
+    "texto": "Si esto se lee, es por que el recorrido de las opciones en el arbol terminó en la conclusión 3"
+  },
+  "4": {
+    "texto": "Esto es la conclusión 4. No se me ocurren que cosas mas poner aquí, ya que solo es un ejemplo de como quedará. Así que habrá que usar la imaginación para suponer que aquí está escrito un texto super interesante :)"
+  },
+  "5": {
+    "texto": "Conclusión 5: este  texto es mas largo de lo habitual para comprobar como se ven varias lineas en la pantalla: En un pequeño pueblo rodeado de montañas, los habitantes disfrutaban de la tranquilidad de la vida rural. Cada mañana, el sol asomaba detrás de las colinas, iluminando los caminos de tierra y llenando el aire con el canto de los pájaros."
+  }
+}
